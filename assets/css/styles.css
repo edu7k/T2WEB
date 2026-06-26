@@ -1,0 +1,959 @@
+/*=========== RESET ============*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f7f7f7;
+}
+
+/*=========== ########## ============*/
+
+
+
+/*=========== ESTILOS GLOBAIS ============*/
+
+span{
+    color:#59b5ff;
+}
+
+button{
+
+    background-color:#59b5ff;
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background-color:#2d9bf0;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ HEADER ################*/
+
+#headerContainer{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 60px;
+
+    background-color:#0c2345;
+
+}
+
+#logo{
+
+    display:flex;
+
+    flex-direction:row;
+
+    align-items:center;
+
+    gap:15px;
+    
+    
+
+}
+
+#logo img{
+
+    width:55px;
+
+}
+
+#logo p{
+
+    color:white;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+#menu{
+
+    display:flex;
+
+    flex-direction:row;
+
+    gap:35px;
+
+}
+
+#menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#menu a:hover{
+
+    color:#59b5ff;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ HERO ################*/
+
+.containerInicio{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 60px;
+
+    background-color:white;
+
+}
+
+.textoInicio{
+
+    width:50%;
+
+}
+
+.textoInicio h1{
+
+    font-size:50px;
+
+    color:#0c2345;
+
+    margin-bottom:20px;
+
+}
+
+.textoInicio p{
+
+    font-size:21px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.imagemInicio{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.imagemInicio img{
+
+    width:430px;
+
+    object-fit:contain;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ TITULOS ################*/
+
+.tituloSecao{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.tituloSecao h2{
+
+    font-size:36px;
+
+    color:#0c2345;
+
+    margin-bottom:10px;
+
+}
+
+.tituloSecao p{
+
+    font-size:20px;
+
+    color:#666;
+
+}
+/*=========== ########## ============*/
+
+
+
+
+/*############ GATOS ################*/
+
+.containerGatos{
+
+    padding:70px 60px;
+
+    background-color:#f7f7f7;
+
+}
+
+.containerCards{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-evenly;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.card{
+
+    width:280px;
+
+    background-color:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    font-size:24px;
+
+    color:#0c2345;
+
+    margin:20px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    color:#666;
+
+    margin:0px 20px 25px 20px;
+
+    line-height:1.7;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ ADOÇÃO ################*/
+
+.containerAdocao{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 60px;
+
+    background-color:white;
+
+}
+
+.adocaoImagem{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.adocaoImagem img{
+
+    width:450px;
+
+    border-radius:10px;
+
+}
+
+.adocaoTexto{
+
+    width:45%;
+
+}
+
+.adocaoTexto h2{
+
+    font-size:36px;
+
+    color:#0c2345;
+
+    margin-bottom:20px;
+
+}
+
+.adocaoTexto p{
+
+    font-size:20px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ PROCESSO ################*/
+
+.containerAtendimento{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 60px;
+
+    background-color:#0c2345;
+
+}
+
+.atendimentoTexto{
+
+    width:45%;
+
+    color:white;
+
+}
+
+.atendimentoTexto h2{
+
+    font-size:36px;
+
+    margin-bottom:30px;
+
+}
+
+.atendimentoTexto p{
+
+    font-size:20px;
+
+    color:#cfd9e7;
+
+    margin-bottom:18px;
+
+}
+
+.atendimentoImagem{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.atendimentoImagem img{
+
+    width:420px;
+
+    border-radius:10px;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ BENEFICIOS ################*/
+
+.containerBeneficios{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-evenly;
+
+    align-items:center;
+
+    padding:70px 60px;
+
+    background-color:#f7f7f7;
+
+}
+
+.beneficio{
+
+    width:260px;
+
+    background-color:white;
+
+    text-align:center;
+
+    padding:35px 25px;
+
+    border-radius:10px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.beneficio i{
+
+    font-size:45px;
+
+    color:#59b5ff;
+
+    margin-bottom:20px;
+
+}
+
+.beneficio h3{
+
+    font-size:24px;
+
+    color:#0c2345;
+
+    margin-bottom:15px;
+
+}
+
+.beneficio p{
+
+    font-size:18px;
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+
+.beneficio:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=========== ########## ============*/
+
+/*############ EQUIPE ################*/
+
+.containerEquipe{
+
+    padding:70px 60px;
+
+    background-color:white;
+
+}
+
+.equipeCards{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:center;
+
+    gap:40px;
+
+}
+
+.membro{
+
+    width:280px;
+
+    text-align:center;
+
+    background-color:#f7f7f7;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.membro img{
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:20px;
+
+}
+
+.membro h3{
+
+    font-size:24px;
+
+    color:#0c2345;
+
+    margin-bottom:8px;
+
+}
+
+.membro span{
+
+    font-size:18px;
+
+    color:#666;
+
+}
+
+.membro:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ FOOTER ################*/
+
+#footer{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    padding:60px;
+
+    background-color:#0c2345;
+
+    color:white;
+
+}
+
+.footerLogo{
+
+    width:35%;
+
+}
+
+.footerLogo h2{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+}
+
+.footerLogo p{
+
+    font-size:18px;
+
+    color:#cfd9e7;
+
+    line-height:1.8;
+
+}
+
+.footerMenu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.footerMenu h3{
+
+    margin-bottom:10px;
+
+}
+
+.footerMenu a{
+
+    color:#cfd9e7;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footerMenu a:hover{
+
+    color:#59b5ff;
+
+}
+
+.footerContato{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.footerContato h3{
+
+    margin-bottom:10px;
+
+}
+
+.footerContato p{
+
+    color:#cfd9e7;
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ RESPONSIVIDADE TABLET ################*/
+
+@media(max-width:1024px){
+
+    #headerContainer{
+
+        flex-direction:column;
+
+        gap:25px;
+
+    }
+
+    .containerInicio{
+
+        flex-direction:column-reverse;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+    .textoInicio{
+
+        width:100%;
+
+    }
+
+    .imagemInicio{
+
+        width:100%;
+
+    }
+
+    .imagemInicio img{
+
+        width:320px;
+
+    }
+
+    .containerCards{
+
+        flex-wrap:wrap;
+
+    }
+
+    .containerAdocao{
+
+        flex-direction:column;
+
+        gap:40px;
+
+    }
+
+    .adocaoImagem{
+
+        width:100%;
+
+    }
+
+    .adocaoTexto{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .containerAtendimento{
+
+        flex-direction:column-reverse;
+
+        gap:40px;
+
+    }
+
+    .atendimentoImagem{
+
+        width:100%;
+
+    }
+
+    .atendimentoTexto{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .containerBeneficios{
+
+        flex-wrap:wrap;
+
+        gap:30px;
+
+    }
+
+    .equipeCards{
+
+        flex-wrap:wrap;
+
+    }
+
+    #footer{
+
+        flex-direction:column;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+    .footerLogo{
+
+        width:100%;
+
+    }
+
+}
+
+/*=========== ########## ============*/
+
+
+
+/*############ RESPONSIVIDADE MOBILE ################*/
+
+@media(max-width:600px){
+
+    #headerContainer{
+
+        padding:25px;
+
+    }
+
+    #menu{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+    .containerInicio{
+
+        padding:40px 20px;
+
+    }
+
+    .textoInicio h1{
+
+        font-size:36px;
+
+    }
+
+    .textoInicio p{
+
+        font-size:18px;
+
+    }
+
+    .imagemInicio img{
+
+        width:260px;
+
+    }
+
+    .containerGatos{
+
+        padding:40px 20px;
+
+    }
+
+    .containerCards{
+
+        flex-direction:column;
+
+    }
+
+    .card{
+
+        width:100%;
+
+    }
+
+    .containerAdocao{
+
+        padding:40px 20px;
+
+    }
+
+    .adocaoImagem img{
+
+        width:100%;
+
+    }
+
+    .containerAtendimento{
+
+        padding:40px 20px;
+
+    }
+
+    .atendimentoImagem img{
+
+        width:100%;
+
+    }
+
+    .containerBeneficios{
+
+        flex-direction:column;
+
+        padding:40px 20px;
+
+    }
+
+    .beneficio{
+
+        width:100%;
+
+    }
+
+    .containerEquipe{
+
+        padding:40px 20px;
+
+    }
+
+    .equipeCards{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .membro{
+
+        width:100%;
+
+    }
+
+    #footer{
+
+        padding:40px 20px;
+
+    }
+
+}
